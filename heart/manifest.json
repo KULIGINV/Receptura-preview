@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "source": "web/components/heart-geometry.ts",
+  "points": 45146,
+  "lineVertices": 58060,
+  "quantization": 8192,
+  "bytes": 754690,
+  "authored": true,
+  "palette": "charcoal-lime"
+}
