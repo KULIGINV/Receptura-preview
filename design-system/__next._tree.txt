@@ -7,4 +7,4 @@
 :HL["/Receptura-preview/_next/static/css/8a65244a64c4be14.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"design-system","h":64,"c":"$Q2"}]]
-0:{"b":"EGrb5CYBcVhT5gPUVtBGU","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"KtbnppYqfs0WtBlD8HD3h","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
