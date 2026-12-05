@@ -1,39 +1,40 @@
 2:"$Sreact.fragment"
-3:I[1974,[],""]
-4:I[4908,[],""]
+3:I[7792,[],""]
+4:I[358,[],""]
 9:"LoadingBoundaryProvider"
-a:I[1974,[],"$9"]
+a:I[7792,[],"$9"]
 b:"$Sreact.view_transition"
-e:"static/chunks/9179-88a0738280f2c033.js"
-f:"static/chunks/1991-fedf07b74c060601.js"
-10:"static/chunks/4222-9822adf0a4839526.js"
-11:"static/chunks/8062-82f78c935214ee37.js"
-12:"static/chunks/app/scenarios/%5Bid%5D/page-440cfe1a22d15a7f.js"
-13:I[6131,["9179","$e","1991","$f","4222","$10","8062","$11","6040","$12"],"Walkthrough"]
-14:I[1791,[],"OutletBoundary"]
-15:"$Sreact.suspense"
-18:"ViewportBoundary"
-19:I[1791,[],"$18"]
-1a:"MetadataBoundary"
-1b:I[1791,[],"$1a"]
-1c:I[2174,[],"IconMark"]
-:HL["/Receptura-preview/_next/static/css/0fa99c7325c410ef.css","style"]
-:HL["/Receptura-preview/_next/static/css/5e5937b01d3c9779.css","style"]
-:HL["/Receptura-preview/_next/static/css/4ff6d310a1a828a0.css","style"]
-:HL["/Receptura-preview/_next/static/css/e7c177a448515906.css","style"]
+e:"static/chunks/1521-9a789e308a2c643b.js"
+f:"static/chunks/6524-a5134e375ef3a739.js"
+10:"static/chunks/306-06dff9a13c3eb23f.js"
+11:"static/chunks/8166-2d0fa233cb351406.js"
+12:"static/chunks/9590-e66a9715bab51af5.js"
+13:"static/chunks/app/scenarios/%5Bid%5D/page-8a828f6fd84b43eb.js"
+14:I[985,["1521","$e","6524","$f","306","$10","8166","$11","9590","$12","6040","$13"],"Walkthrough"]
+15:I[2429,[],"OutletBoundary"]
+16:"$Sreact.suspense"
+19:"ViewportBoundary"
+1a:I[2429,[],"$19"]
+1b:"MetadataBoundary"
+1c:I[2429,[],"$1b"]
+1d:I[8376,[],"IconMark"]
+:HL["/Receptura-preview/_next/static/css/fcce5af2d2e535ca.css","style"]
+:HL["/Receptura-preview/_next/static/css/805e1a80e1a541e6.css","style"]
+:HL["/Receptura-preview/_next/static/css/4d7ad9789e74ce6c.css","style"]
+:HL["/Receptura-preview/_next/static/css/6216b36fe1a81b87.css","style"]
 6:X
 6:C
 7:X
-d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","$L13","uncertain",{"id":"uncertain","group":"document","title":"Неизвестная дата"}]],[["$","link","0",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/0fa99c7325c410ef.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/5e5937b01d3c9779.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/4ff6d310a1a828a0.css","precedence":"next"}],["$","link","3",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/e7c177a448515906.css","precedence":"next"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":"$@17","v":null,"s":"$7"}}]]
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","$L14","uncertain",{"id":"uncertain","group":"document","title":"Неизвестная дата"}]],[["$","link","0",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/fcce5af2d2e535ca.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/805e1a80e1a541e6.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/4d7ad9789e74ce6c.css","precedence":"next"}],["$","link","3",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/6216b36fe1a81b87.css","precedence":"next"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":"$@18","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"id","t":"d","k":"uncertain","s":[]},"h":100,"d":{"r":["$","$La",null,{"loading":[["$","$b","l",{"exit":"content-loaded","children":["$","main",null,{"className":"case-run","children":["$","div",null,{"className":"case-surface","children":["$","div",null,{"role":"status","className":"loading-rows","children":[["$","span",null,{"className":"sr-only","children":"Открываем сценарий"}],[["$","div","0",{"aria-hidden":"true","children":[["$","div",null,{"className":"skeleton-line"}],["$","div",null,{"className":"skeleton-line short"}]]}],["$","div","1",{"aria-hidden":"true","children":[["$","div",null,{"className":"skeleton-line"}],["$","div",null,{"className":"skeleton-line short"}]]}],["$","div","2",{"aria-hidden":"true","children":[["$","div",null,{"className":"skeleton-line"}],["$","div",null,{"className":"skeleton-line short"}]]}]]]}]}]}]}],[],null],"children":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}]}],"p":"$@c","v":"$6","s":"$7"},"c":"$Qd"}]]
 1:[["children",{"s":"scenarios","h":72,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":24,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Receptura — справочник здоровья"}],["$","meta","1",{"name":"description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","meta","2",{"property":"og:title","content":"Receptura — справочник здоровья"}],["$","meta","3",{"property":"og:description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","meta","4",{"property":"og:site_name","content":"Receptura"}],["$","meta","5",{"property":"og:locale","content":"ru_RU"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Receptura — справочник здоровья"}],["$","meta","9",{"name":"twitter:description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","link","10",{"rel":"icon","href":"/Receptura-preview/brand/mark.svg"}],["$","$L1c","11",{}]]}]}],null]}],null]}],"p":"$@1d","v":null,"s":"$7"}},"a":"$@1e","u":"$@1f","b":"j46aziuaIWjlpidpY83Ur"}
-16:null
-1f:true
+0:{"t":{"t":{"s":"","h":24,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Receptura — справочник здоровья"}],["$","meta","1",{"name":"description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","meta","2",{"property":"og:title","content":"Receptura — справочник здоровья"}],["$","meta","3",{"property":"og:description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","meta","4",{"property":"og:site_name","content":"Receptura"}],["$","meta","5",{"property":"og:locale","content":"ru_RU"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Receptura — справочник здоровья"}],["$","meta","9",{"name":"twitter:description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","link","10",{"rel":"icon","href":"/Receptura-preview/brand/mark.svg"}],["$","$L1d","11",{}]]}]}],null]}],null]}],"p":"$@1e","v":null,"s":"$7"}},"a":"$@1f","u":"$@20","b":"wxr-1R_qvWACFtkp0w7wK"}
+17:null
+20:true
 7:300
 7:C
-1e:0
+1f:0
 c:"$undefined"
 5:"$undefined"
-1d:"$undefined"
-17:"$undefined"
+1e:"$undefined"
+18:"$undefined"
