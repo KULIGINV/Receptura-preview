@@ -1,17 +1,17 @@
 2:"$Sreact.fragment"
 3:"static/chunks/1521-9a789e308a2c643b.js"
-4:"static/chunks/app/design-system/layout-5af5c239404c6cb5.js"
+4:"static/chunks/app/design-system/layout-955ff198003af00d.js"
 5:I[9674,["1521","$3","2014","$4"],"CatalogLayout"]
 6:I[7792,[],""]
 7:I[358,[],""]
 e:"static/chunks/6524-312f49798d8cd057.js"
 f:"static/chunks/6363-00f4122814776d38.js"
-10:"static/chunks/306-4e66faccfecb224a.js"
+10:"static/chunks/306-7701f3d105f11440.js"
 11:"static/chunks/8166-2169c34d2065b437.js"
-12:"static/chunks/6661-d23145178726d8bd.js"
+12:"static/chunks/7026-a94b7070fb24b9a4.js"
 13:"static/chunks/5178-a19547248c36f192.js"
-14:"static/chunks/app/design-system/%5Bsection%5D/page-7ea1b268302fc729.js"
-15:I[5178,["1521","$3","6524","$e","6363","$f","306","$10","8166","$11","6661","$12","5178","$13","1637","$14"],"Catalog"]
+14:"static/chunks/app/design-system/%5Bsection%5D/page-a8f19bd678cef5b5.js"
+15:I[5178,["1521","$3","6524","$e","6363","$f","306","$10","8166","$11","7026","$12","5178","$13","1637","$14"],"Catalog"]
 16:I[2429,[],"OutletBoundary"]
 17:"$Sreact.suspense"
 1a:"ViewportBoundary"
@@ -19,7 +19,7 @@ f:"static/chunks/6363-00f4122814776d38.js"
 1c:"MetadataBoundary"
 1d:I[2429,[],"$1c"]
 1e:I[8376,[],"IconMark"]
-:HL["/Receptura-preview/_next/static/css/0f81d5600ab9bc34.css","style"]
+:HL["/Receptura-preview/_next/static/css/d3b37d1accc432b4.css","style"]
 :HL["/Receptura-preview/_next/static/css/887fcdd56ae1bd19.css","style"]
 :HL["/Receptura-preview/_next/static/css/c358e3805af441b2.css","style"]
 :HL["/Receptura-preview/_next/static/css/4d7ad9789e74ce6c.css","style"]
@@ -27,10 +27,10 @@ f:"static/chunks/6363-00f4122814776d38.js"
 9:X
 c:X
 c:C
-d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","$L15","buttons",{"id":"buttons"}]],[["$","link","0",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/0f81d5600ab9bc34.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/887fcdd56ae1bd19.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/c358e3805af441b2.css","precedence":"next"}],["$","link","3",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/4d7ad9789e74ce6c.css","precedence":"next"}],["$","link","4",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/9aea79e8740acfbd.css","precedence":"next"}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$9"}}]]
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","$L15","buttons",{"id":"buttons"}]],[["$","link","0",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/d3b37d1accc432b4.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/887fcdd56ae1bd19.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/c358e3805af441b2.css","precedence":"next"}],["$","link","3",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/4d7ad9789e74ce6c.css","precedence":"next"}],["$","link","4",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/9aea79e8740acfbd.css","precedence":"next"}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$9"}}]]
 a:[["children",{"s":{"n":"section","t":"d","k":"buttons","s":["colors"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
 1:[["children",{"s":"design-system","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Дизайн-система · Receptura"}],["$","meta","1",{"name":"description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Receptura — справочник здоровья"}],["$","meta","4",{"property":"og:description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","meta","5",{"property":"og:site_name","content":"Receptura"}],["$","meta","6",{"property":"og:locale","content":"ru_RU"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"Receptura — справочник здоровья"}],["$","meta","10",{"name":"twitter:description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","link","11",{"rel":"icon","href":"/Receptura-preview/brand/mark.svg"}],["$","$L1e","12",{}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$9"}},"a":"$@20","u":"$@21","b":"lNxTipoCWaPyMoPcE4vyQ"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Дизайн-система · Receptura"}],["$","meta","1",{"name":"description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Receptura — справочник здоровья"}],["$","meta","4",{"property":"og:description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","meta","5",{"property":"og:site_name","content":"Receptura"}],["$","meta","6",{"property":"og:locale","content":"ru_RU"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"Receptura — справочник здоровья"}],["$","meta","10",{"name":"twitter:description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","link","11",{"rel":"icon","href":"/Receptura-preview/brand/mark.svg"}],["$","$L1e","12",{}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$9"}},"a":"$@20","u":"$@21","b":"O7JS0uD6dSgDFzvs-qtm_"}
 18:null
 21:true
 9:300
