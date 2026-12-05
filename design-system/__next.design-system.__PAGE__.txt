@@ -1,13 +1,13 @@
 2:"$Sreact.fragment"
 3:"static/chunks/1521-9a789e308a2c643b.js"
 4:"static/chunks/2357-b6d2a698b154ac2f.js"
-5:"static/chunks/app/design-system/layout-8ccef420ee966585.js"
+5:"static/chunks/app/design-system/layout-92253a5dada34c84.js"
 6:I[4534,["1521","$3","2357","$4","2014","$5"],"CatalogGate"]
 7:I[9674,["1521","$3","2357","$4","2014","$5"],"CatalogLayout"]
 8:I[7792,[],""]
 9:I[358,[],""]
 d:I[2637,[],"ClientPageRoot"]
-e:"static/chunks/app/design-system/page-617468f45d330bad.js"
+e:"static/chunks/app/design-system/page-4b86ccd59ac59eae.js"
 f:I[4664,["1521","$3","6253","$e"],"default"]
 12:I[2429,[],"OutletBoundary"]
 13:"$Sreact.suspense"
@@ -16,10 +16,11 @@ f:I[4664,["1521","$3","6253","$e"],"default"]
 18:"MetadataBoundary"
 19:I[2429,[],"$18"]
 1a:I[8376,[],"IconMark"]
+:HL["/Receptura-preview/_next/static/css/8a65244a64c4be14.css","style"]
 b:X
 c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$Ld",null,{"Component":"$f","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@10","$@11"]}}],null,["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$b"}}]]
-1:[["children",{"s":"design-system","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"children":["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Дизайн-система · Receptura"}],["$","meta","1",{"name":"description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Receptura — справочник здоровья"}],["$","meta","4",{"property":"og:description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","meta","5",{"property":"og:site_name","content":"Receptura"}],["$","meta","6",{"property":"og:locale","content":"ru_RU"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"Receptura — справочник здоровья"}],["$","meta","10",{"name":"twitter:description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","link","11",{"rel":"icon","href":"/Receptura-preview/brand/mark.svg"}],["$","$L1a","12",{}]]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$b"}},"a":"$@1c","u":"$@1d","b":"rkFbKHQ5wWhDll78hFIXa"}
+1:[["children",{"s":"design-system","h":64,"d":{"r":["$","$2","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/8a65244a64c4be14.css","precedence":"next"}]],["$","$L6",null,{"children":["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Дизайн-система · Receptura"}],["$","meta","1",{"name":"description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Receptura — справочник здоровья"}],["$","meta","4",{"property":"og:description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","meta","5",{"property":"og:site_name","content":"Receptura"}],["$","meta","6",{"property":"og:locale","content":"ru_RU"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"Receptura — справочник здоровья"}],["$","meta","10",{"name":"twitter:description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","link","11",{"rel":"icon","href":"/Receptura-preview/brand/mark.svg"}],["$","$L1a","12",{}]]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$b"}},"a":"$@1c","u":"$@1d","b":"A-jUzvh6wPF04MeQG1nii"}
 10:{}
 11:"$c:0:1:d:r:props:children:0:props:serverProvidedParams:params"
 14:null
