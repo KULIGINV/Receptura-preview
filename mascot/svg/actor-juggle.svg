@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="3840" height="480" viewBox="0 0 3840 480">
 <style>[fill="#1b1818"]{fill:light-dark(#1b1818,var(--mode-surface-natural-alpha-vivid-secondary,#1b1818))}
 [fill="#1b1819"]{fill:light-dark(#1b1819,var(--mode-surface-natural-alpha-vivid-secondary,#1b1819))}
-[fill="#de859c"]{fill:light-dark(#de859c,var(--mode-content-accent-secondary,#de859c))}
+[fill="#de859c"]{fill:light-dark(#de859c,var(--mode-content-accent-burgundy-secondary,#de859c))}
 [fill="#fffbf6"]{fill:light-dark(#fffbf6,var(--mode-background-natural-primary,#fffbf6))}
 [stroke="#1b1818"]{stroke:light-dark(#1b1818,var(--mode-surface-natural-alpha-vivid-secondary,#1b1818))}
 [stroke="#d3c5c0"]{stroke:light-dark(#d3c5c0,var(--mode-content-natural-alpha-tertiary,#d3c5c0))}

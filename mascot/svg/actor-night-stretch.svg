@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="3840" height="480" viewBox="0 0 3840 480">
 <style>:root{color-scheme:dark}[fill="#1b1818"]{fill:light-dark(#1b1818,var(--mode-surface-natural-alpha-vivid-secondary,#89B0FFF6))}
-[fill="#444f80"]{fill:light-dark(#444f80,var(--mode-surface-accent-alpha-vivid-secondary,#FEA0C1DB))}
+[fill="#444f80"]{fill:light-dark(#444f80,var(--mode-surface-accent-burgundy-alpha-vivid-secondary,#FEA0C1DB))}
 [fill="#fffbf6"]{fill:light-dark(#fffbf6,var(--mode-background-natural-primary,#0D1120))}
 [stroke="#1b1818"]{stroke:light-dark(#1b1818,var(--mode-surface-natural-alpha-vivid-secondary,#89B0FFF6))}
 [stroke="#476ddf"]{stroke:light-dark(#476ddf,var(--mode-surface-accent-cobalt-vivid-tertiary,#476DDF))}

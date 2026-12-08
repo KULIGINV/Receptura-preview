@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="15360" height="480" viewBox="0 0 15360 480">
 <style>:root{color-scheme:dark}[fill="#1b1818"]{fill:light-dark(#1b1818,var(--mode-surface-natural-alpha-vivid-secondary,#89B0FFF6))}
-[fill="#97485f"]{fill:light-dark(#97485f,var(--mode-surface-accent-primary,#872E43))}
+[fill="#97485f"]{fill:light-dark(#97485f,var(--mode-surface-accent-fuchsia-primary,#872E43))}
 [fill="#a97748"]{fill:light-dark(#a97748,var(--mode-surface-accent-apricot-vivid-primary,#E9C8A9))}
-[fill="#c47694"]{fill:light-dark(#c47694,var(--mode-surface-accent-vivid-secondary,#DC8CAA))}
+[fill="#c47694"]{fill:light-dark(#c47694,var(--mode-surface-accent-burgundy-vivid-secondary,#DC8CAA))}
 [fill="#d7deff"]{fill:light-dark(#d7deff,var(--mode-content-natural-secondary,#D7DEFF))}
 [fill="#f3ddcb"]{fill:light-dark(#f3ddcb,var(--mode-content-brand-tertiary,#F3DDCB))}
 [fill="#fbd17f"]{fill:light-dark(#fbd17f,var(--mode-content-warning-secondary,#FFF0DB))}

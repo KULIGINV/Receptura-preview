@@ -4,7 +4,7 @@
 [fill="#fffbf6"]{fill:light-dark(#fffbf6,var(--mode-background-natural-primary,#fffbf6))}
 [stroke="#1b1818"]{stroke:light-dark(#1b1818,var(--mode-surface-natural-alpha-vivid-secondary,#1b1818))}
 [stroke="#d3c5c0"]{stroke:light-dark(#d3c5c0,var(--mode-content-natural-alpha-tertiary,#d3c5c0))}
-[stroke="#de859c"]{stroke:light-dark(#de859c,var(--mode-content-accent-secondary,#de859c))}
+[stroke="#de859c"]{stroke:light-dark(#de859c,var(--mode-content-accent-burgundy-secondary,#de859c))}
 [stroke="#fffbf6"]{stroke:light-dark(#fffbf6,var(--mode-background-natural-primary,#fffbf6))}</style>
 <defs>
 <path id="p0" fill="none" stroke="#1b1818" stroke-width="2.5000" stroke-linecap="round" stroke-linejoin="round" d="M71.0000 85.0000C68.3333 105.6667 67.3333 122.0000 68.0000 134.0000"/>

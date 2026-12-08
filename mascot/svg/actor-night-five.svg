@@ -3,9 +3,9 @@
 [fill="#1b1819"]{fill:light-dark(#1b1819,var(--mode-surface-natural-alpha-vivid-secondary,#89B0FFF6))}
 [fill="#476ddf"]{fill:light-dark(#476ddf,var(--mode-surface-accent-cobalt-vivid-tertiary,#476DDF))}
 [fill="#504dc3"]{fill:light-dark(#504dc3,var(--mode-surface-accent-cobalt-vivid-secondary,#504DC3))}
-[fill="#97485f"]{fill:light-dark(#97485f,var(--mode-surface-accent-primary,#872E43))}
+[fill="#97485f"]{fill:light-dark(#97485f,var(--mode-surface-accent-fuchsia-primary,#872E43))}
 [fill="#a97748"]{fill:light-dark(#a97748,var(--mode-surface-accent-apricot-vivid-primary,#E9C8A9))}
-[fill="#c47694"]{fill:light-dark(#c47694,var(--mode-surface-accent-vivid-secondary,#DC8CAA))}
+[fill="#c47694"]{fill:light-dark(#c47694,var(--mode-surface-accent-burgundy-vivid-secondary,#DC8CAA))}
 [fill="#d7deff"]{fill:light-dark(#d7deff,var(--mode-content-natural-secondary,#D7DEFF))}
 [fill="#f3ddcb"]{fill:light-dark(#f3ddcb,var(--mode-content-brand-tertiary,#F3DDCB))}
 [fill="#fff8f1"]{fill:light-dark(#fff8f1,var(--mode-content-brand-primary,#FFF8F1))}
