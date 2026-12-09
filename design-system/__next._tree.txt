@@ -2,8 +2,8 @@
 :HL["/Receptura-preview/_next/static/css/2081427be4ab656f.css","style"]
 :HL["/Receptura-preview/_next/static/css/6d15a07fa38680e2.css","style"]
 :HL["/Receptura-preview/_next/static/css/d229af633298a131.css","style"]
-:HL["/Receptura-preview/_next/static/css/43339080dd705f21.css","style"]
+:HL["/Receptura-preview/_next/static/css/f99b9c710947b42d.css","style"]
 :HL["/Receptura-preview/_next/static/css/6da282d1b4885d75.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"design-system","h":64,"c":"$Q2"}]]
-0:{"b":"j_6PbkUoLo6ZzmbtpFdS6","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"btxuunCjbzRcgH_k9jx1N","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
