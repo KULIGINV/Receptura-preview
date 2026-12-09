@@ -1,6 +1,6 @@
 :HL["/Receptura-preview/_next/static/css/18b13a70785d46cf.css","style"]
 :HL["/Receptura-preview/_next/static/css/2081427be4ab656f.css","style"]
-:HL["/Receptura-preview/_next/static/css/6d15a07fa38680e2.css","style"]
+:HL["/Receptura-preview/_next/static/css/221f7d07c816f28b.css","style"]
 :HL["/Receptura-preview/_next/static/css/d229af633298a131.css","style"]
 :HL["/Receptura-preview/_next/static/css/f99b9c710947b42d.css","style"]
 :HL["/Receptura-preview/_next/static/css/6da282d1b4885d75.css","style"]
@@ -13,4 +13,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"section","t":"d","k":"question-field","s":["colors"]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"design-system","h":64,"c":"$Q2"}]]
-0:{"b":"btxuunCjbzRcgH_k9jx1N","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"iiRu3ufcgvTwWPoFFTCCI","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

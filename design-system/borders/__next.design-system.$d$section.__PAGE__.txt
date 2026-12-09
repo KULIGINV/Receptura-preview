@@ -1,17 +1,17 @@
 2:"$Sreact.fragment"
 3:"static/chunks/2140-2324682f4a938451.js"
-4:"static/chunks/app/design-system/layout-6e1b6fd85bff5957.js"
+4:"static/chunks/app/design-system/layout-d7f1615d61d5d6b0.js"
 5:I[74046,["2140","$3","2014","$4"],"CatalogLayout"]
 6:I[80089,[],""]
 7:I[1693,[],""]
 e:"static/chunks/9176-bb2199583daf3e82.js"
 f:"static/chunks/5751-eb39c486d7f81f3d.js"
 10:"static/chunks/6913-ee95b023b77a583d.js"
-11:"static/chunks/2649-5d4fff5ce4bec706.js"
-12:"static/chunks/1860-eaef0e803eeec65f.js"
+11:"static/chunks/2649-7d8ea8184d0006d6.js"
+12:"static/chunks/1860-01cdf6daeeed1a4c.js"
 13:"static/chunks/8578-51aee84fa596f3cc.js"
 14:"static/chunks/8274-f67098cc96c386c1.js"
-15:"static/chunks/app/design-system/%5Bsection%5D/page-6324f9c5da902f3b.js"
+15:"static/chunks/app/design-system/%5Bsection%5D/page-9c12761281a59000.js"
 16:I[98274,["2140","$3","9176","$e","5751","$f","6913","$10","2649","$11","1860","$12","8578","$13","8274","$14","1637","$15"],"Catalog"]
 17:I[55356,[],"OutletBoundary"]
 18:"$Sreact.suspense"
@@ -33,7 +33,7 @@ c:C
 d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","$L16","borders",{"id":"borders"}]],[["$","link","0",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/ab61632b3997de60.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/957dc6adafb3e54c.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/bc88d1fa5f1bb678.css","precedence":"next"}],["$","link","3",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/82ec6e381839ebe8.css","precedence":"next"}],["$","link","4",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/ce7506f800ad0ed4.css","precedence":"next"}],["$","link","5",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/15efaeb768786ba3.css","precedence":"next"}]],["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}],"p":"$@1a","v":null,"s":"$9"}}]]
 a:[["children",{"s":{"n":"section","t":"d","k":"borders","s":["colors"]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
 1:[["children",{"s":"design-system","h":64,"d":{"r":["$","$2","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Receptura-preview/_next/static/css/6da282d1b4885d75.css","precedence":"next"}]],["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Дизайн-система · Receptura"}],["$","meta","1",{"name":"description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Receptura — справочник здоровья"}],["$","meta","4",{"property":"og:description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","meta","5",{"property":"og:site_name","content":"Receptura"}],["$","meta","6",{"property":"og:locale","content":"ru_RU"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"Receptura — справочник здоровья"}],["$","meta","10",{"name":"twitter:description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","link","11",{"rel":"icon","href":"/Receptura-preview/brand/mark.svg"}],["$","$L1f","12",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$9"}},"a":"$@21","u":"$@22","b":"btxuunCjbzRcgH_k9jx1N"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Дизайн-система · Receptura"}],["$","meta","1",{"name":"description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Receptura — справочник здоровья"}],["$","meta","4",{"property":"og:description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","meta","5",{"property":"og:site_name","content":"Receptura"}],["$","meta","6",{"property":"og:locale","content":"ru_RU"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"Receptura — справочник здоровья"}],["$","meta","10",{"name":"twitter:description","content":"Задайте вопрос о самочувствии или приложите результаты анализов. Рецептура поможет разобраться в показателях и подготовить вопросы врачу."}],["$","link","11",{"rel":"icon","href":"/Receptura-preview/brand/mark.svg"}],["$","$L1f","12",{}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$9"}},"a":"$@21","u":"$@22","b":"iiRu3ufcgvTwWPoFFTCCI"}
 19:null
 22:true
 9:300
