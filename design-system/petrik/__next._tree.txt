@@ -1,8 +1,8 @@
 :HL["/Receptura-preview/_next/static/css/18b13a70785d46cf.css","style"]
 :HL["/Receptura-preview/_next/static/css/2081427be4ab656f.css","style"]
-:HL["/Receptura-preview/_next/static/css/99ea1a94e4057fb7.css","style"]
+:HL["/Receptura-preview/_next/static/css/b34f065bd73ef020.css","style"]
 :HL["/Receptura-preview/_next/static/css/f7ab8a15cf993df0.css","style"]
-:HL["/Receptura-preview/_next/static/css/64300200cd7cb828.css","style"]
+:HL["/Receptura-preview/_next/static/css/fd6c224306afa199.css","style"]
 :HL["/Receptura-preview/_next/static/css/6da282d1b4885d75.css","style"]
 :HL["/Receptura-preview/_next/static/css/ab61632b3997de60.css","style"]
 :HL["/Receptura-preview/_next/static/css/957dc6adafb3e54c.css","style"]
@@ -13,4 +13,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"section","t":"d","k":"petrik","s":["colors"]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"design-system","h":64,"c":"$Q2"}]]
-0:{"b":"4GigXW8D3yMnIi8G4Mjff","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"TgkdWhnJLj2ZnseDfHFk1","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
