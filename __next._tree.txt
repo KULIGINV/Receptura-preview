@@ -11,6 +11,6 @@
 :HL["/Receptura-preview/_next/static/css/c2dea4524e8dac1f.css","style"]
 :HL["/Receptura-preview/_next/static/css/ce7506f800ad0ed4.css","style"]
 :HL["/Receptura-preview/_next/static/css/87f7d22e27a9b941.css","style"]
-:HL["/Receptura-preview/_next/static/css/4d43403d10e87756.css","style"]
+:HL["/Receptura-preview/_next/static/css/608a6e7266d1f198.css","style"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"TgkdWhnJLj2ZnseDfHFk1","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"1gRauACkvpyOoA4KLmVQk","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
